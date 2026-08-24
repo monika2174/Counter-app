@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Counter App</title>
+  <style>
+    body { font-family: sans-serif; display:flex; justify-content:center; align-items:center; height:100vh; background:#f0f0f0; }
+    .box { text-align:center; background:white; padding:40px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.2); }
+    #count { font-size:70px; margin:20px; }
+    button { padding:12px 20px; font-size:18px; margin:5px; border:none; border-radius:8px; cursor:pointer; }
+    .inc { background:#4caf50; color:white; }
+    .dec { background:#f44336; color:white; }
+    .reset { background:#333; color:white; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Counter</h2>
+    <div id="count">0</div>
+    <button class="inc" onclick="increment()">+</button>
+    <button class="reset" onclick="resetCounter()">Reset</button>
+    <button class="dec" onclick="decrement()">-</button>
+  </div>
+
+<script>
+  let count = 0;
+  const countDisplay = document.getElementById("count");
+
+  function updateDisplay() {
+    countDisplay.innerText = count;
+  }
+
+  function increment() {
+    count++;
+    updateDisplay();
+  }
+
+  function decrement() {
+    count--;
+    updateDisplay();
+  }
+
+  function resetCounter() {
+    count = 0;
+    updateDisplay();
+  }
+</script>
+</body>
+</html>
